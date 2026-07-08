@@ -1,0 +1,22 @@
+To run plugin:
+- Add to audacity plugin folder
+- Leave channel count at 4 for best results, as implementation is not complete (8 was working slightly at one point, but now it introduces noticable pure tones)
+- Keep volume low as there is some clipping, especially with the drums
+
+Parameters:
+	Decay Gain:
+		- Gain for the FDN feedback path 
+
+	Total Diffuse Delay (ms): 
+		- The total amount of delay introduced by all the diffuse steps
+
+	FDN Delay:
+		- The delay for the delay line in the FDN in ms
+
+	Diffuse Steps:
+		- The amount of diffuse steps to be carried out (each diffuse step delays input and propogates it accross every channel)
+
+	Number of Channels:
+		- The amount of channels to be used for duplicating or spliting the input
+	
+
